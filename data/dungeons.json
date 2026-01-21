@@ -1,0 +1,38 @@
+[
+  {
+    "id": "stage_1_1",
+    "name": "Slime Forest (Easy)",
+    "description": "A peaceful forest inhabited by weak slimes.",
+    "recommended_level": 1,
+    "stamina_cost": 5,
+    "boss_entity_id": "monster_slime",
+    "first_clear_rewards": {
+      "items": {"item_material_slime_gel": 5},
+      "exp": 100,
+      "gold": 50
+    },
+    "repeat_rewards": {
+      "items": {"item_material_slime_gel": 1},
+      "exp": 20,
+      "gold": 10
+    }
+  },
+  {
+    "id": "stage_1_2",
+    "name": "Wolf Den (Normal)",
+    "description": "Beware of the wolves lurking in the shadows.",
+    "recommended_level": 3,
+    "stamina_cost": 10,
+    "boss_entity_id": "monster_wolf",
+    "first_clear_rewards": {
+      "items": {"item_material_wolf_fang": 2},
+      "exp": 300,
+      "gold": 150
+    },
+    "repeat_rewards": {
+      "items": {"item_material_wolf_fang": 1},
+      "exp": 50,
+      "gold": 30
+    }
+  }
+]

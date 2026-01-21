@@ -1,0 +1,69 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/ArtifactsView.gd" id="1_art"]
+
+[node name="ArtifactsView" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_art")
+
+[node name="VBox" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 20.0
+offset_top = 20.0
+offset_right = -20.0
+offset_bottom = -80.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 20
+
+[node name="Label" type="Label" parent="VBox"]
+layout_mode = 2
+text = "Artifacts & Companions"
+horizontal_alignment = 1
+
+[node name="Equipped" type="VBoxContainer" parent="VBox"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Label" type="Label" parent="VBox/Equipped"]
+layout_mode = 2
+text = "Equipped Companion"
+
+[node name="List" type="ItemList" parent="VBox/Equipped"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="UnequipBtn" type="Button" parent="VBox/Equipped"]
+layout_mode = 2
+text = "Unequip"
+
+[node name="Inventory" type="VBoxContainer" parent="VBox"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Label" type="Label" parent="VBox/Inventory"]
+layout_mode = 2
+text = "Inventory"
+
+[node name="List" type="ItemList" parent="VBox/Inventory"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="EquipBtn" type="Button" parent="VBox/Inventory"]
+layout_mode = 2
+text = "Equip"
+
+[node name="StatusLabel" type="Label" parent="VBox"]
+layout_mode = 2
+horizontal_alignment = 1
+
+[connection signal="pressed" from="VBox/Equipped/UnequipBtn" to="." method="_on_unequip_btn_pressed"]
+[connection signal="pressed" from="VBox/Inventory/EquipBtn" to="." method="_on_equip_btn_pressed"]

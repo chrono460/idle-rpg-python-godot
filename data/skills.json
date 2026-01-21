@@ -1,0 +1,41 @@
+[
+  {
+    "id": "skill_fireball",
+    "name": "Fireball",
+    "description": "Hurls a ball of fire dealing 150% Magic Damage.",
+    "skill_type": "DAMAGE",
+    "damage_multiplier": 1.5,
+    "flat_bonus": 0.0,
+    "damage_type": "fire",
+    "target_type": "single",
+    "cost": { "attr_mp_cur": 10 },
+    "cooldown": 2.0,
+    "apply_status": ["effect_burn"]
+  },
+  {
+    "id": "skill_ice_shard",
+    "name": "Ice Shard",
+    "description": "Fires a sharp shard of ice dealing 120% Magic Damage.",
+    "skill_type": "DAMAGE",
+    "damage_multiplier": 1.2,
+    "flat_bonus": 10.0,
+    "damage_type": "water",
+    "target_type": "single",
+    "cost": { "attr_mp_cur": 8 },
+    "cooldown": 1.0,
+    "apply_status": ["effect_freeze"]
+  },
+  {
+    "id": "skill_minor_heal",
+    "name": "Minor Heal",
+    "description": "Restores HP based on 100% Magic Attack.",
+    "skill_type": "HEAL",
+    "damage_multiplier": 1.0,
+    "flat_bonus": 0.0,
+    "damage_type": "light",
+    "target_type": "ally",
+    "cost": { "attr_mp_cur": 15 },
+    "cooldown": 3.0,
+    "apply_status": ["effect_regeneration"]
+  }
+]

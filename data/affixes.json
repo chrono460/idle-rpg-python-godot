@@ -1,0 +1,32 @@
+{
+  "affixes": {
+    "groups": [
+        {
+        "id": "common_offense",
+        "affixes": [
+            {"attr_id": "attr_str", "min": 1, "max": 5},
+            {"attr_id": "attr_dex", "min": 1, "max": 5}
+        ]
+        },
+        {
+        "id": "rare_offense",
+        "affixes": [
+            {"attr_id": "attr_crit_rate", "min": 0.01, "max": 0.05},
+            {"attr_id": "attr_crit_dmg", "min": 0.1, "max": 0.3}
+        ]
+        },
+        {
+        "id": "common_defense",
+        "affixes": [
+            {"attr_id": "attr_vit", "min": 1, "max": 5},
+            {"attr_id": "attr_def", "min": 10, "max": 50}
+        ]
+        }
+    ],
+    "quality_rules": {
+        "common": {"group_weights": {"common_offense": 10, "common_defense": 10}, "count": 1},
+        "rare": {"group_weights": {"common_offense": 5, "rare_offense": 5, "common_defense": 5}, "count": 2},
+        "epic": {"group_weights": {"common_offense": 2, "rare_offense": 10, "common_defense": 2}, "count": 3}
+    }
+  }
+}

@@ -1,0 +1,274 @@
+[
+  {
+    "id": "effect_stun",
+    "name": "Stunned",
+    "effect_type": "CONTROL",
+    "trigger_condition": "PASSIVE",
+    "duration_type": "TURN_BASED",
+    "stacking_rule": "UNIQUE",
+    "description": "Cannot act. Skip turn."
+  },
+  {
+    "id": "effect_freeze",
+    "name": "Frozen",
+    "effect_type": "CONTROL",
+    "trigger_condition": "PASSIVE",
+    "duration_type": "TURN_BASED",
+    "stacking_rule": "UNIQUE",
+    "description": "Cannot act. Physical damage taken may increase."
+  },
+  {
+    "id": "effect_silence",
+    "name": "Silenced",
+    "effect_type": "CONTROL",
+    "trigger_condition": "PASSIVE",
+    "duration_type": "TURN_BASED",
+    "stacking_rule": "UNIQUE",
+    "description": "Cannot use Skills. Can only use Normal Attack."
+  },
+  {
+    "id": "effect_disarm",
+    "name": "Disarmed",
+    "effect_type": "CONTROL",
+    "trigger_condition": "PASSIVE",
+    "duration_type": "TURN_BASED",
+    "stacking_rule": "UNIQUE",
+    "description": "Cannot use Normal Attack. Can only use Magic/Skills."
+  },
+  {
+    "id": "effect_root",
+    "name": "Rooted",
+    "effect_type": "CONTROL",
+    "trigger_condition": "PASSIVE",
+    "duration_type": "TURN_BASED",
+    "stacking_rule": "UNIQUE",
+    "description": "Cannot Dodge. Cannot Move."
+  },
+  {
+    "id": "effect_sleep",
+    "name": "Asleep",
+    "effect_type": "CONTROL",
+    "trigger_condition": "PASSIVE",
+    "duration_type": "TURN_BASED",
+    "stacking_rule": "UNIQUE",
+    "description": "Cannot act. Removed immediately upon taking ANY damage."
+  },
+  {
+    "id": "effect_confusion",
+    "name": "Confused",
+    "effect_type": "CONTROL",
+    "trigger_condition": "PASSIVE",
+    "duration_type": "TURN_BASED",
+    "stacking_rule": "UNIQUE",
+    "description": "Auto-attacks random target."
+  },
+  {
+    "id": "effect_taunt",
+    "name": "Taunted",
+    "effect_type": "CONTROL",
+    "trigger_condition": "PASSIVE",
+    "duration_type": "TURN_BASED",
+    "stacking_rule": "UNIQUE",
+    "description": "Forced to attack the source of Taunt."
+  },
+  {
+    "id": "effect_charm",
+    "name": "Charmed",
+    "effect_type": "CONTROL",
+    "trigger_condition": "PASSIVE",
+    "duration_type": "TURN_BASED",
+    "stacking_rule": "UNIQUE",
+    "description": "Treated as enemy's ally."
+  },
+  {
+    "id": "effect_poison",
+    "name": "Poison",
+    "effect_type": "DOT",
+    "trigger_condition": "ON_TURN_START",
+    "duration_type": "TURN_BASED",
+    "stacking_rule": "STACKABLE",
+    "max_stacks": 5,
+    "value": 0.05,
+    "description": "Take % MaxHP damage at Turn Start."
+  },
+  {
+    "id": "effect_burn",
+    "name": "Burn",
+    "effect_type": "DOT",
+    "trigger_condition": "ON_TURN_START",
+    "duration_type": "TURN_BASED",
+    "stacking_rule": "STACKABLE",
+    "max_stacks": 5,
+    "value": 5,
+    "description": "Take Fire damage based on Attacker.Atk at Turn Start."
+  },
+  {
+    "id": "effect_bleed",
+    "name": "Bleed",
+    "effect_type": "DOT",
+    "trigger_condition": "ON_TURN_START",
+    "duration_type": "TURN_BASED",
+    "stacking_rule": "STACKABLE",
+    "max_stacks": 5,
+    "value": 1,
+    "description": "Take Phys dmg."
+  },
+  {
+    "id": "effect_regeneration",
+    "name": "Regeneration",
+    "effect_type": "HOT",
+    "trigger_condition": "ON_TURN_START",
+    "duration_type": "TURN_BASED",
+    "stacking_rule": "STACKABLE",
+    "max_stacks": 3,
+    "value": 50.0,
+    "modifier_type": "FLAT",
+    "description": "Heals 50 HP per turn."
+  },
+  {
+    "id": "effect_empower",
+    "name": "Empower",
+    "effect_type": "STAT_MOD",
+    "trigger_condition": "PASSIVE",
+    "duration_type": "TURN_BASED",
+    "stacking_rule": "UNIQUE",
+    "stat_id": "attr_atk",
+    "value": 0.2,
+    "modifier_type": "PCT",
+    "description": "Atk +20%."
+  },
+  {
+    "id": "effect_weaken",
+    "name": "Weaken",
+    "effect_type": "STAT_MOD",
+    "trigger_condition": "PASSIVE",
+    "duration_type": "TURN_BASED",
+    "stacking_rule": "UNIQUE",
+    "stat_id": "attr_atk",
+    "value": -0.2,
+    "modifier_type": "PCT",
+    "description": "Atk -20%."
+  },
+  {
+    "id": "effect_armor_up",
+    "name": "Armor Up",
+    "effect_type": "STAT_MOD",
+    "trigger_condition": "PASSIVE",
+    "duration_type": "TURN_BASED",
+    "stacking_rule": "STACKABLE",
+    "max_stacks": 3,
+    "stat_id": "attr_def",
+    "value": 0.2,
+    "modifier_type": "PCT",
+    "description": "Def +20%."
+  },
+  {
+    "id": "effect_sunder",
+    "name": "Sunder",
+    "effect_type": "STAT_MOD",
+    "trigger_condition": "PASSIVE",
+    "duration_type": "TURN_BASED",
+    "stacking_rule": "STACKABLE",
+    "max_stacks": 3,
+    "stat_id": "attr_def",
+    "value": -0.2,
+    "modifier_type": "PCT",
+    "description": "Def -20%."
+  },
+  {
+    "id": "effect_haste",
+    "name": "Haste",
+    "effect_type": "STAT_MOD",
+    "trigger_condition": "PASSIVE",
+    "duration_type": "TURN_BASED",
+    "stacking_rule": "UNIQUE",
+    "stat_id": "attr_spd",
+    "value": 0.3,
+    "modifier_type": "PCT",
+    "description": "Speed +30%."
+  },
+  {
+    "id": "effect_slow",
+    "name": "Slow",
+    "effect_type": "STAT_MOD",
+    "trigger_condition": "PASSIVE",
+    "duration_type": "TURN_BASED",
+    "stacking_rule": "UNIQUE",
+    "stat_id": "attr_spd",
+    "value": -0.3,
+    "modifier_type": "PCT",
+    "description": "Speed -30%."
+  },
+  {
+    "id": "effect_blind",
+    "name": "Blind",
+    "effect_type": "STAT_MOD",
+    "trigger_condition": "PASSIVE",
+    "duration_type": "TURN_BASED",
+    "stacking_rule": "UNIQUE",
+    "stat_id": "attr_acc",
+    "value": -0.5,
+    "modifier_type": "PCT",
+    "description": "Accuracy -50%."
+  },
+  {
+    "id": "effect_shield",
+    "name": "Shield",
+    "effect_type": "SHIELD",
+    "trigger_condition": "PASSIVE",
+    "duration_type": "TURN_BASED",
+    "stacking_rule": "STACKABLE",
+    "description": "Absorbs damage."
+  },
+  {
+    "id": "effect_reflect",
+    "name": "Thorns",
+    "effect_type": "STAT_MOD",
+    "trigger_condition": "PASSIVE",
+    "duration_type": "TURN_BASED",
+    "stacking_rule": "UNIQUE",
+    "stat_id": "attr_reflect",
+    "value": 0.2,
+    "modifier_type": "FLAT",
+    "description": "Reflects 20% damage."
+  },
+  {
+    "id": "effect_vamp",
+    "name": "Vampirism",
+    "effect_type": "STAT_MOD",
+    "trigger_condition": "PASSIVE",
+    "duration_type": "TURN_BASED",
+    "stacking_rule": "UNIQUE",
+    "stat_id": "attr_lifesteal",
+    "value": 0.2,
+    "modifier_type": "FLAT",
+    "description": "Heals for 20% of damage dealt."
+  },
+  {
+    "id": "effect_doom",
+    "name": "Doom",
+    "effect_type": "TRIGGER",
+    "trigger_condition": "PASSIVE",
+    "duration_type": "TURN_BASED",
+    "stacking_rule": "UNIQUE",
+    "description": "Countdown N turns. On expiry, target dies."
+  },
+  {
+    "id": "effect_link",
+    "name": "Soul Link",
+    "effect_type": "SPECIAL",
+    "trigger_condition": "PASSIVE",
+    "duration_type": "TURN_BASED",
+    "stacking_rule": "UNIQUE",
+    "description": "Damage received is split with linked target."
+  },
+  {
+    "id": "effect_mark",
+    "name": "Mark",
+    "effect_type": "SPECIAL",
+    "trigger_condition": "PASSIVE",
+    "duration_type": "TURN_BASED",
+    "stacking_rule": "UNIQUE",
+    "description": "Triggers extra combo/damage when hit."
+  }
+]

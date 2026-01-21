@@ -1,0 +1,6 @@
+*.db
+*.pyc
+/.vscode
+/frontend/.godot
+*.uid
+/frontend/build

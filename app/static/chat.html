@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Idle RPG Admin - Chat Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Idle RPG Admin Panel</h1>
+            <p>Chat Management Tool</p>
+            <nav>
+                <a href="index.html" class="btn secondary">Auctions</a>
+                <a href="chat.html" class="btn primary" aria-current="page">Chat</a>
+            </nav>
+        </header>
+
+        <section class="card">
+            <h2>Send System Message</h2>
+            <form id="send-chat-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="channel-select">Channel: <span style="color: #a94442; margin-left: 2px;" aria-hidden="true">*</span></label>
+                        <select id="channel-select" required>
+                            <option value="SYSTEM">SYSTEM</option>
+                            <option value="GLOBAL">GLOBAL</option>
+                            <option value="DM">DM</option>
+                        </select>
+                    </div>
+                    <div class="form-group" id="recipient-group" style="display: none;">
+                        <label for="recipient-input">Recipient ID: <span style="color: #a94442; margin-left: 2px;" aria-hidden="true">*</span></label>
+                        <input type="text" id="recipient-input" placeholder="User ID">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="message-input">Message: <span style="color: #a94442; margin-left: 2px;" aria-hidden="true">*</span></label>
+                    <textarea id="message-input" rows="3" required placeholder="Type system announcement..."></textarea>
+                </div>
+
+                <button type="submit" class="btn primary">Send Message</button>
+            </form>
+            <div id="form-message" class="message" aria-live="polite" aria-atomic="true"></div>
+        </section>
+
+        <section class="card">
+            <div class="header-row">
+                <h2>Chat History</h2>
+                <button id="refresh-btn" class="btn secondary">Refresh</button>
+            </div>
+            <div class="table-container">
+                <table id="chat-table">
+                    <thead>
+                        <tr>
+                            <th scope="col">Time</th>
+                            <th scope="col">Sender</th>
+                            <th scope="col">Channel</th>
+                            <th scope="col">To</th>
+                            <th scope="col">Message</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td colspan="5">Loading...</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </div>
+
+    <script src="chat.js"></script>
+</body>
+</html>

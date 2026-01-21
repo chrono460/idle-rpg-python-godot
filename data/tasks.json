@@ -1,0 +1,41 @@
+[ {
+    "task_id": "new_user_login",
+    "type": "new_user_login",
+    "target_id": "",
+    "count": 0,
+    "name": "Welcome",
+    "description": "New user login.",
+    "rewards": {
+      "item_currency_gold": 1000000,
+      "item_weapon_iron_sword": 1,
+      "item_artifact_life_seed": 1,
+      "item_artifact_fire_spirit": 1,
+      "gem_ruby_small": 2,
+      "book_basic_cultivation": 1,
+      "book_fire_arts": 1
+    }
+  },
+  {
+    "task_id": "quest_kill_slime_1",
+    "type": "kill_monster",
+    "target_id": "monster_slime",
+    "count": 1,
+    "name": "Slime Hunter",
+    "description": "Kill 1 Slime to prove your worth.",
+    "rewards": {
+      "item_currency_gold": 50
+    }
+  },
+  {
+      "task_id": "quest_kill_slimes_5",
+      "type": "kill_monster",
+      "target_id": "monster_slime",
+      "count": 5,
+      "name": "Slime Exterminator",
+      "description": "Kill 5 Slimes.",
+      "rewards": {
+          "item_currency_gold": 200,
+          "item_potion_heal_01": 2
+      }
+  }
+]

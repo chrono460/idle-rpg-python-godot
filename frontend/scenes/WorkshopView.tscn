@@ -1,0 +1,75 @@
+[gd_scene load_steps=2 format=3 uid="uid://bfgal6yecw813"]
+
+[ext_resource type="Script" uid="uid://buc65qy4b40oy" path="res://scripts/ui/WorkshopView.gd" id="1_work"]
+
+[node name="WorkshopView" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_work")
+
+[node name="TabContainer" type="TabContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+current_tab = 2
+
+[node name="Enhance" type="TabBar" parent="TabContainer"]
+visible = false
+layout_mode = 2
+metadata/_tab_index = 0
+
+[node name="HBox" type="HBoxContainer" parent="TabContainer/Enhance"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="InventoryList" type="ItemList" parent="TabContainer/Enhance/HBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Controls" type="VBoxContainer" parent="TabContainer/Enhance/HBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+alignment = 1
+
+[node name="EnhanceBtn" type="Button" parent="TabContainer/Enhance/HBox/Controls"]
+layout_mode = 2
+text = "Enhance"
+
+[node name="LogLabel" type="Label" parent="TabContainer/Enhance/HBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Select an item..."
+
+[node name="Refine" type="TabBar" parent="TabContainer"]
+visible = false
+layout_mode = 2
+metadata/_tab_index = 1
+
+[node name="Label" type="Label" parent="TabContainer/Refine"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+text = "Refining UI Placeholder"
+
+[node name="Socket" type="TabBar" parent="TabContainer"]
+layout_mode = 2
+metadata/_tab_index = 2
+
+[node name="Label" type="Label" parent="TabContainer/Socket"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+text = "Socketing UI Placeholder"
+
+[connection signal="pressed" from="TabContainer/Enhance/HBox/Controls/EnhanceBtn" to="." method="_on_enhance_btn_pressed"]

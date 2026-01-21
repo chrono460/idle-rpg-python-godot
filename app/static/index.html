@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Idle RPG Admin - Auction Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Idle RPG Admin Panel</h1>
+            <p>Auction Management Tool</p>
+            <nav>
+                <a href="index.html" class="btn primary" aria-current="page">Auctions</a>
+                <a href="chat.html" class="btn secondary">Chat</a>
+            </nav>
+        </header>
+
+        <section class="card">
+            <h2>Create System Auction</h2>
+            <form id="create-form">
+                <div class="form-group">
+                    <label for="item-select">Item: <span style="color: #a94442; margin-left: 2px;" aria-hidden="true">*</span></label>
+                    <select id="item-select" required>
+                        <option value="">Loading items...</option>
+                    </select>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="count">Count: <span style="color: #a94442; margin-left: 2px;" aria-hidden="true">*</span></label>
+                        <input type="number" id="count" value="1" min="1" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="price">Price: <span style="color: #a94442; margin-left: 2px;" aria-hidden="true">*</span></label>
+                        <input type="number" id="price" value="100" min="1" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="duration">Duration (Hours): <span style="color: #a94442; margin-left: 2px;" aria-hidden="true">*</span></label>
+                        <input type="number" id="duration" value="24" min="1" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="currency">Currency:</label>
+                        <select id="currency">
+                            <option value="item_currency_gold">Gold</option>
+                            <option value="item_currency_spirit_stone">Spirit Stone</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-row checkbox-row">
+                    <div class="form-group-check">
+                        <input type="checkbox" id="is-bid" checked>
+                        <label for="is-bid">Allow Bidding?</label>
+                    </div>
+                    <div class="form-group-check">
+                        <input type="checkbox" id="is-blind">
+                        <label for="is-blind">Blind Auction?</label>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn primary">Create Listing</button>
+            </form>
+            <div id="form-message" class="message" aria-live="polite" aria-atomic="true"></div>
+        </section>
+
+        <section class="card">
+            <div class="header-row">
+                <h2>Active Listings</h2>
+                <button id="refresh-btn" class="btn secondary">Refresh</button>
+            </div>
+            <div class="table-container">
+                <table id="listings-table">
+                    <thead>
+                        <tr>
+                            <th scope="col">ID</th>
+                            <th scope="col">Item</th>
+                            <th scope="col">Count</th>
+                            <th scope="col">Price</th>
+                            <th scope="col">Currency</th>
+                            <th scope="col">High Bid</th>
+                            <th scope="col">Type</th>
+                            <th scope="col">Blind?</th>
+                            <th scope="col">Expires</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td colspan="9">Loading...</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

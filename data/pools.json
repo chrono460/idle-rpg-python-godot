@@ -1,0 +1,25 @@
+[
+    {
+        "pool_id": "pool_black_market_basic",
+        "entries": [
+            {
+                "item_id": "item_material_iron",
+                "weight": 50,
+                "min_count": 1,
+                "max_count": 5
+            },
+            {
+                "item_id": "item_material_herb",
+                "weight": 30,
+                "min_count": 1,
+                "max_count": 10
+            },
+            {
+                "item_id": "item_rare_gem",
+                "weight": 10,
+                "min_count": 1,
+                "max_count": 1
+            }
+        ]
+    }
+]

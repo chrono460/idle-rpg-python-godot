@@ -1,0 +1,273 @@
+[
+  {
+    "id": "item_currency_gold",
+    "name": "Gold Coin",
+    "type": "currency",
+    "stackable": true,
+    "base_price": 1,
+    "description": "Standard currency used for trading."
+  },
+  {
+    "id": "item_currency_spirit_stone",
+    "name": "Spirit Stone",
+    "type": "currency",
+    "stackable": true,
+    "base_price": 1000,
+    "description": "Premium currency used for cultivation and high-end trading."
+  },
+  {
+    "id": "item_currency_sect_contribution",
+    "name": "Sect Contribution",
+    "type": "currency",
+    "stackable": true,
+    "base_price": 1,
+    "description": "Points earned by contributing to your sect."
+  },
+  {
+      "id": "item_potion_health_small",
+      "name": "Small Health Potion",
+      "type": "consumable",
+      "stackable": true,
+      "base_price": 100,
+      "description": "Restores 50 HP."
+  },
+  {
+      "id": "item_material_iron",
+      "name": "Iron Ore",
+      "type": "material",
+      "stackable": true,
+      "base_price": 10,
+      "description": "Common crafting material."
+  },
+  {
+      "id": "item_material_herb",
+      "name": "Spirit Herb",
+      "type": "material",
+      "stackable": true,
+      "base_price": 20,
+      "description": "Common alchemy material."
+  },
+  {
+      "id": "item_rare_gem",
+      "name": "Rare Gem",
+      "type": "material",
+      "stackable": true,
+      "base_price": 500,
+      "description": "Rare gem for socketing.",
+      "socketable": true,
+      "base_stats": {
+          "attr_atk": 5.0
+      }
+  },
+  {
+      "id": "gem_ruby_small",
+      "name": "Small Ruby",
+      "type": "material",
+      "stackable": true,
+      "base_price": 200,
+      "description": "A small ruby.",
+      "socketable": true,
+      "base_stats": {
+          "attr_atk": 10.0
+      }
+  },
+  {
+      "id": "gem_sapphire_small",
+      "name": "Small Sapphire",
+      "type": "material",
+      "stackable": true,
+      "base_price": 200,
+      "description": "A small sapphire.",
+      "socketable": true,
+      "base_stats": {
+          "attr_def": 5.0
+      }
+  },
+  {
+      "id": "item_sect_token_basic",
+      "name": "Sect Badge",
+      "type": "misc",
+      "stackable": true,
+      "base_price": 100,
+      "description": "A badge signifying basic sect membership."
+  },
+  {
+      "id": "item_manual_sect_technique",
+      "name": "Sect Secret Manual",
+      "type": "consumable",
+      "stackable": true,
+      "base_price": 5000,
+      "description": "A manual containing secret sect techniques."
+  },
+  {
+      "id": "item_a",
+      "name": "Test Item A",
+      "type": "misc",
+      "stackable": true,
+      "base_price": 50,
+      "description": "Test item."
+  },
+  {
+      "id": "item_b",
+      "name": "Test Item B",
+      "type": "misc",
+      "stackable": true,
+      "base_price": 60,
+      "description": "Test item."
+  },
+  {
+      "id": "item_rare",
+      "name": "Test Rare Item",
+      "type": "misc",
+      "stackable": true,
+      "base_price": 1000,
+      "description": "Test rare item."
+  },
+  {
+      "id": "item_weapon_iron_sword",
+      "name": "Iron Sword",
+      "type": "equipment",
+      "stackable": false,
+      "base_price": 150,
+      "description": "A basic iron sword.",
+      "craftable": true,
+      "slot_type": "weapon",
+      "base_stats": {
+          "attr_atk": 10.0
+      },
+      "max_sockets": 2,
+      "components": []
+  },
+  {
+      "id": "item_armor_leather_tunic",
+      "name": "Leather Tunic",
+      "type": "equipment",
+      "stackable": false,
+      "base_price": 120,
+      "description": "Simple leather armor.",
+      "craftable": true,
+      "slot_type": "chest",
+      "base_stats": {
+          "attr_hp_max": 20.0,
+          "attr_def": 5.0
+      },
+      "components": []
+  },
+  {
+      "id": "item_offhand_wooden_shield",
+      "name": "Wooden Shield",
+      "type": "equipment",
+      "stackable": false,
+      "base_price": 80,
+      "description": "A sturdy wooden shield.",
+      "craftable": true,
+      "slot_type": "offhand",
+      "base_stats": {
+          "attr_def": 8.0,
+          "attr_hp_max": 10.0
+      },
+      "components": []
+  },
+  {
+      "id": "item_artifact_fire_spirit",
+      "name": "Fire Spirit",
+      "type": "equipment",
+      "stackable": false,
+      "base_price": 500,
+      "description": "A minor fire spirit that attacks enemies every 3 seconds.",
+      "craftable": false,
+      "slot_type": "companion",
+      "base_stats": {},
+      "artifact_data": {
+          "trigger_type": "interval",
+          "trigger_value": 3.0,
+          "skill_id": "skill_fireball",
+          "target_type": "enemy_random"
+      }
+  },
+  {
+      "id": "item_artifact_life_seed",
+      "name": "Life Seed",
+      "type": "equipment",
+      "stackable": false,
+      "base_price": 600,
+      "description": "A seed of life that heals the owner at the start of their turn.",
+      "craftable": false,
+      "slot_type": "companion",
+      "base_stats": {},
+      "artifact_data": {
+          "trigger_type": "turn_start",
+          "skill_id": "skill_minor_heal",
+          "target_type": "self"
+      }
+  },
+  {
+      "id": "item_ring_boss_slayer",
+      "name": "Ring of the Giant Slayer",
+      "type": "equipment",
+      "stackable": false,
+      "base_price": 2000,
+      "description": "Increases damage against Bosses.",
+      "craftable": true,
+      "slot_type": "ring",
+      "base_stats": {
+          "attr_dmg_boss": 0.2
+      },
+      "components": []
+  },
+  {
+      "id": "gem_armor_piercer",
+      "name": "Armor Piercing Needle",
+      "type": "material",
+      "stackable": true,
+      "base_price": 500,
+      "description": "A sharp needle that penetrates armor.",
+      "socketable": true,
+      "base_stats": {
+          "attr_pen_phy": 10.0
+      }
+  },
+  {
+      "id": "item_shield_spiked",
+      "name": "Spiked Shield",
+      "type": "equipment",
+      "stackable": false,
+      "base_price": 300,
+      "description": "Reflects damage back to the attacker.",
+      "craftable": true,
+      "slot_type": "offhand",
+      "base_stats": {
+          "attr_def": 10.0,
+          "attr_reflect": 0.1
+      },
+      "components": []
+  },
+  {
+      "id": "book_basic_cultivation",
+      "name": "Basic Cultivation",
+      "type": "equipment",
+      "stackable": false,
+      "base_price": 2000,
+      "description": "A book teaching the basics of cultivation.",
+      "slot_type": "skill_book",
+      "skill_book_data": {
+          "tree_id": "tree_basic_cultivation",
+          "partial_bonus_pct": 0.1
+      },
+      "components": []
+  },
+  {
+      "id": "book_fire_arts",
+      "name": "Scripture of Fire",
+      "type": "equipment",
+      "stackable": false,
+      "base_price": 2000,
+      "description": "A book teaching the arts of Fire.",
+      "slot_type": "skill_book",
+      "skill_book_data": {
+          "tree_id": "tree_fire_mage",
+          "partial_bonus_pct": 0.1
+      },
+      "components": []
+  }
+]

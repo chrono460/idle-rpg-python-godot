@@ -1,0 +1,80 @@
+[
+  {
+    "id": "tree_basic_cultivation",
+    "name": "Basic Cultivation",
+    "nodes": [
+      {
+        "id": "meditation_technique",
+        "name": "Meditation Technique",
+        "type": "passive",
+        "description": "Increases max Qi (HP).",
+        "max_level": 5,
+        "cost": { "item_currency_gold": 100 },
+        "attributes": { "attr_hp_max": 10.0 }
+      },
+      {
+        "id": "body_tempering",
+        "name": "Body Tempering",
+        "type": "passive",
+        "description": "Increases Strength.",
+        "parent_ids": ["meditation_technique"],
+        "max_level": 3,
+        "cost": { "item_currency_gold": 200 },
+        "attributes": { "attr_str": 5.0 }
+      },
+      {
+        "id": "body_tempering_2",
+        "name": "Body Tempering",
+        "type": "passive",
+        "description": "Increases Strength.",
+        "parent_ids": ["body_tempering"],
+        "max_level": 5,
+        "cost": { "item_currency_gold": 1000 },
+        "attributes": { "attr_str": 5.0 }
+      },
+      {
+        "id": "ancient_wisdom",
+        "name": "Ancient Wisdom",
+        "type": "passive",
+        "description": "Time-gated knowledge.",
+        "parent_ids": ["meditation_technique"],
+        "time_gate_seconds": 1,
+        "attributes": { "attr_sp_gain_base": 10.0 }
+      }
+    ]
+  },
+  {
+    "id": "tree_fire_mage",
+    "name": "Fire Mage",
+    "nodes": [
+      {
+        "id": "fireball_jutsu",
+        "name": "Fireball Jutsu",
+        "type": "active",
+        "description": "Unlock Fireball skill.",
+        "unlock_skill_id": "skill_fireball",
+        "cost": { "item_currency_gold": 1000 }
+      },
+      {
+        "id": "fire_damage",
+        "name": "Fire Damage",
+        "type": "passive",
+        "description": "Increases Fire Damage.",
+        "parent_ids": ["fireball_jutsu"],
+        "max_level": 5,
+        "cost": { "item_currency_gold": 100 },
+        "attributes": { "attr_dmg_fire": 1.0 }
+      },
+      {
+        "id": "fire_damage_2",
+        "name": "Fire Damage II",
+        "type": "passive",
+        "description": "Increases Fire Damage II.",
+        "parent_ids": ["fire_damage"],
+        "max_level": 5,
+        "cost": { "item_currency_gold": 100 },
+        "attributes": { "attr_dmg_fire": 1.0 }
+      }
+    ]
+  }
+]

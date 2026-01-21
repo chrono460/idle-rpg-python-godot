@@ -1,0 +1,18 @@
+{
+    "base_hit_rate": 0.9,
+    "base_crit_rate": 0.05,
+    "base_crit_damage_multiplier": 1.5,
+    "damage_formula": "attacker.get('attr_atk') * 1.0",
+    "healing_formula": "attacker.get('attr_atk_mag') * 1.0",
+    "defense_formula": "damage * (1 - (defense / (defense + K)))",
+    "mitigation_k_formula": "50",
+    "hit_chance_formula": "0.9 + (attacker.get('attr_acc', 0) - target.get('attr_eva', 0)) * 0.01",
+    "crit_chance_formula": "0.05 + (attacker.get('attr_crit', 0) - target.get('attr_crit_res', 0)) * 0.01",
+    "elemental_matrix": {
+        "metal": { "metal": 1.0, "wood": 1.5, "water": 0.8, "fire": 0.8, "earth": 1.0 },
+        "wood": { "metal": 0.8, "wood": 1.0, "water": 0.8, "fire": 0.8, "earth": 1.5 },
+        "water": { "metal": 1.0, "wood": 1.0, "water": 1.0, "fire": 1.5, "earth": 0.8 },
+        "fire": { "metal": 1.5, "wood": 0.8, "water": 0.8, "fire": 1.0, "earth": 1.0 },
+        "earth": { "metal": 0.8, "wood": 0.8, "water": 1.5, "fire": 1.0, "earth": 1.0 }
+    }
+}

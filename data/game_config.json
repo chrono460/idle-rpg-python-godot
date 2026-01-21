@@ -1,0 +1,178 @@
+{
+  "attributes": [
+    { "id": "attr_str", "type": "primary", "name": "Strength", "default": 10.0 },
+    { "id": "attr_con", "type": "primary", "name": "Constitution", "default": 10.0 },
+    { "id": "attr_dex", "type": "primary", "name": "Dexterity", "default": 10.0 },
+    { "id": "attr_int", "type": "primary", "name": "Intelligence", "default": 10.0 },
+    { "id": "attr_wil", "type": "primary", "name": "Willpower", "default": 10.0 },
+    { "id": "attr_luc", "type": "primary", "name": "Luck", "default": 10.0 },
+
+    { "id": "attr_hp_max", "type": "secondary", "name": "Max HP", "default": 100.0 },
+    { "id": "attr_mp_max", "type": "secondary", "name": "Max MP", "default": 50.0 },
+    { "id": "attr_atk", "type": "secondary", "name": "Physical Attack", "default": 0.0 },
+    { "id": "attr_atk_mag", "type": "secondary", "name": "Magic Attack", "default": 0.0 },
+    { "id": "attr_def", "type": "secondary", "name": "Physical Defense", "default": 0.0 },
+    { "id": "attr_def_mag", "type": "secondary", "name": "Magic Defense", "default": 0.0 },
+    { "id": "attr_spd", "type": "secondary", "name": "Speed", "default": 10.0 },
+
+    { "id": "attr_acc", "type": "secondary", "name": "Accuracy", "default": 0.0 },
+    { "id": "attr_eva", "type": "secondary", "name": "Evasion", "default": 0.0 },
+    { "id": "attr_crit", "type": "secondary", "name": "Critical Rate", "default": 0.0 },
+    { "id": "attr_crit_dmg", "type": "secondary", "name": "Critical Damage", "default": 1.5 },
+    { "id": "attr_crit_res", "type": "secondary", "name": "Critical Resistance", "default": 0.0 },
+
+    { "id": "attr_pen_phy", "type": "secondary", "name": "Physical Penetration", "default": 0.0 },
+    { "id": "attr_pen_phy_pct", "type": "secondary", "name": "Physical Penetration %", "default": 0.0 },
+    { "id": "attr_pen_mag", "type": "secondary", "name": "Magic Penetration", "default": 0.0 },
+    { "id": "attr_pen_mag_pct", "type": "secondary", "name": "Magic Penetration %", "default": 0.0 },
+
+    { "id": "attr_dmg_fire", "type": "secondary", "name": "Fire Damage Bonus", "default": 0.0 },
+    { "id": "attr_dmg_water", "type": "secondary", "name": "Water Damage Bonus", "default": 0.0 },
+    { "id": "attr_dmg_wood", "type": "secondary", "name": "Wood Damage Bonus", "default": 0.0 },
+    { "id": "attr_dmg_metal", "type": "secondary", "name": "Metal Damage Bonus", "default": 0.0 },
+    { "id": "attr_dmg_earth", "type": "secondary", "name": "Earth Damage Bonus", "default": 0.0 },
+
+    { "id": "attr_res_fire", "type": "secondary", "name": "Fire Resistance", "default": 0.0 },
+    { "id": "attr_res_water", "type": "secondary", "name": "Water Resistance", "default": 0.0 },
+    { "id": "attr_res_wood", "type": "secondary", "name": "Wood Resistance", "default": 0.0 },
+    { "id": "attr_res_metal", "type": "secondary", "name": "Metal Resistance", "default": 0.0 },
+    { "id": "attr_res_earth", "type": "secondary", "name": "Earth Resistance", "default": 0.0 },
+
+    { "id": "attr_dmg_amp", "type": "secondary", "name": "Damage Amplification", "default": 0.0 },
+    { "id": "attr_dmg_red", "type": "secondary", "name": "Damage Reduction", "default": 0.0 },
+
+    { "id": "attr_aggro_mod", "type": "hidden", "name": "Aggro Modifier", "default": 1.0 },
+    { "id": "attr_cd_red", "type": "hidden", "name": "Cooldown Reduction", "default": 0.0 },
+    { "id": "attr_eff_hit", "type": "hidden", "name": "Effect Hit Rate", "default": 0.0 },
+    { "id": "attr_eff_res", "type": "hidden", "name": "Effect Resistance", "default": 0.0 },
+    { "id": "attr_lifesteal", "type": "hidden", "name": "Lifesteal %", "default": 0.0 },
+    { "id": "attr_reflect", "type": "hidden", "name": "Reflect %", "default": 0.0 },
+    { "id": "attr_act_gauge_rec", "type": "hidden", "name": "Action Gauge Recovery", "default": 0.0 },
+
+    { "id": "attr_exp_gain_base", "type": "primary", "name": "Base EXP Gain", "default": 1.0 },
+    { "id": "attr_exp_gain_pct", "type": "secondary", "name": "EXP Gain Bonus %", "default": 0.0 },
+    { "id": "attr_sp_gain_base", "type": "primary", "name": "Base SP Gain", "default": 0.0 },
+    { "id": "attr_sp_gain_pct", "type": "secondary", "name": "SP Gain Bonus %", "default": 0.0 },
+    { "id": "attr_gold_rate", "type": "secondary", "name": "Gold Rate", "default": 1.0 },
+    { "id": "attr_drop_rate", "type": "secondary", "name": "Drop Rate", "default": 1.0 },
+    { "id": "attr_craft_succ", "type": "secondary", "name": "Craft Success Rate", "default": 1.0 },
+    { "id": "attr_max_bag", "type": "secondary", "name": "Bag Capacity", "default": 20.0 },
+    { "id": "attr_shop_disc", "type": "secondary", "name": "Shop Discount", "default": 0.0 },
+
+    { "id": "attr_dmg_boss", "type": "tertiary", "name": "Boss Damage Bonus", "default": 0.0 },
+    { "id": "attr_dmg_pvp", "type": "tertiary", "name": "PVP Damage Bonus", "default": 0.0 },
+    { "id": "attr_execute_line", "type": "tertiary", "name": "Execute Threshold", "default": 0.0 },
+    { "id": "attr_low_hp_dmg", "type": "tertiary", "name": "Low HP Damage", "default": 0.0 },
+    { "id": "attr_ele_mastery", "type": "tertiary", "name": "Elemental Mastery", "default": 0.0 },
+    { "id": "attr_shield_eff", "type": "tertiary", "name": "Shield Efficiency", "default": 0.0 },
+    { "id": "attr_heal_eff", "type": "tertiary", "name": "Healing Efficiency", "default": 0.0 },
+
+    { "id": "attr_is_boss", "type": "hidden", "name": "Is Boss", "default": 0.0 },
+    { "id": "attr_is_player", "type": "hidden", "name": "Is Player", "default": 0.0 }
+  ],
+  "formulas": [
+    {
+      "target_attr": "attr_hp_max",
+      "expression": "attr_str * 10 + attr_con * 15",
+      "dependencies": ["attr_str", "attr_con"]
+    },
+    {
+      "target_attr": "attr_mp_max",
+      "expression": "attr_int * 10",
+      "dependencies": ["attr_int"]
+    },
+    {
+        "target_attr": "attr_atk",
+        "expression": "attr_str * 2",
+        "dependencies": ["attr_str"]
+    },
+    {
+        "target_attr": "attr_atk_mag",
+        "expression": "attr_int * 2",
+        "dependencies": ["attr_int"]
+    },
+    {
+        "target_attr": "attr_def",
+        "expression": "attr_con * 1",
+        "dependencies": ["attr_con"]
+    },
+    {
+        "target_attr": "attr_spd",
+        "expression": "attr_dex * 0.5 + 10",
+        "dependencies": ["attr_dex"]
+    },
+    {
+        "target_attr": "attr_crit",
+        "expression": "attr_dex * 0.1 + attr_luc * 0.1",
+        "dependencies": ["attr_dex", "attr_luc"]
+    },
+    {
+        "target_attr": "attr_crit_res",
+        "expression": "attr_wil * 0.1",
+        "dependencies": ["attr_wil"]
+    },
+    {
+        "target_attr": "attr_pen_phy",
+        "expression": "attr_str * 0.1",
+        "dependencies": ["attr_str"]
+    }
+  ],
+  "entities": [
+    {
+      "config_id": "player_default",
+      "name": "Novice Cultivator",
+      "initial_attributes": {
+        "attr_str": 10.0,
+        "attr_con": 10.0,
+        "attr_dex": 10.0,
+        "attr_int": 10.0,
+        "attr_wil": 10.0,
+        "attr_luc": 10.0,
+        "attr_is_player": 1.0,
+        "attr_exp_gain_base": 1.0,
+        "attr_exp_gain_pct": 0.0
+      },
+      "components": ["AttributeComponent", "InventoryComponent", "ProgressionComponent", "TaskTrackerComponent", "EquipmentComponent", "SkillStateComponent", "SectComponent", "DialogueStateComponent"]
+    },
+    {
+      "config_id": "monster_slime",
+      "name": "Slime",
+      "initial_attributes": {
+        "attr_str": 5.0,
+        "attr_con": 5.0,
+        "attr_dex": 5.0,
+        "attr_int": 1.0,
+        "attr_wil": 1.0,
+        "attr_luc": 1.0,
+        "attr_hp_max": 50.0,
+        "attr_atk": 10.0,
+        "attr_spd": 8.0,
+        "attr_is_boss": 0.0
+      },
+      "components": ["AttributeComponent", "BattleStateComponent"]
+    },
+    {
+      "config_id": "monster_wolf",
+      "name": "Dire Wolf",
+      "initial_attributes": {
+        "attr_str": 12.0,
+        "attr_con": 8.0,
+        "attr_dex": 15.0,
+        "attr_int": 5.0,
+        "attr_wil": 5.0,
+        "attr_luc": 5.0,
+        "attr_hp_max": 120.0,
+        "attr_atk": 25.0,
+        "attr_spd": 15.0,
+        "attr_is_boss": 0.0
+      },
+      "components": ["AttributeComponent", "BattleStateComponent"]
+    }
+  ],
+  "auction": {
+    "listing_fee": 10,
+    "transaction_tax_rate": 0.05,
+    "listing_duration_hours": 48,
+    "min_bid_increment": 5
+  }
+}

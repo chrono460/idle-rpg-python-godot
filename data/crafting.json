@@ -1,0 +1,21 @@
+{
+  "crafting": {
+    "enhancement": {
+        "cost_formula": "level * 10",
+        "resource_id": "item_currency_gold",
+        "max_level": 20,
+        "success_rate_base": 1.0,
+        "success_rate_decay": 0.05
+    },
+    "socketing": {
+        "unlock_level_interval": 5,
+        "max_sockets": 3,
+        "cost": 1000,
+        "resource_id": "item_currency_gold"
+    },
+    "refining": {
+        "cost": 500,
+        "resource_id": "item_currency_gold"
+    }
+  }
+}

@@ -1,0 +1,66 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/BottomNav.gd" id="1_nav"]
+
+[node name="BottomNav" type="HBoxContainer"]
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 60.0
+grow_horizontal = 2
+alignment = 1
+script = ExtResource("1_nav")
+
+[node name="DashboardBtn" type="Button" parent="."]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Home"
+
+[node name="InventoryBtn" type="Button" parent="."]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Bag"
+
+[node name="CharacterBtn" type="Button" parent="."]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Character"
+
+[node name="MarketBtn" type="Button" parent="."]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Market"
+
+[node name="SkillTreeBtn" type="Button" parent="."]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Skills"
+
+[node name="WorkshopBtn" type="Button" parent="."]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Craft"
+
+[node name="ArtifactsBtn" type="Button" parent="."]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Artifacts"
+
+[node name="DungeonBtn" type="Button" parent="."]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Battle"
+
+[node name="SectBtn" type="Button" parent="."]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Sect"
+
+[connection signal="pressed" from="DashboardBtn" to="." method="_on_dashboard_pressed"]
+[connection signal="pressed" from="InventoryBtn" to="." method="_on_inventory_pressed"]
+[connection signal="pressed" from="CharacterBtn" to="." method="_on_character_pressed"]
+[connection signal="pressed" from="MarketBtn" to="." method="_on_market_pressed"]
+[connection signal="pressed" from="SkillTreeBtn" to="." method="_on_skill_tree_pressed"]
+[connection signal="pressed" from="WorkshopBtn" to="." method="_on_workshop_pressed"]
+[connection signal="pressed" from="ArtifactsBtn" to="." method="_on_artifacts_pressed"]
+[connection signal="pressed" from="DungeonBtn" to="." method="_on_dungeon_pressed"]
+[connection signal="pressed" from="SectBtn" to="." method="_on_sect_pressed"]

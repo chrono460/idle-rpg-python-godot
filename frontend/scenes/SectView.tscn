@@ -1,0 +1,123 @@
+[gd_scene load_steps=2 format=3 uid="uid://sectview123"]
+
+[ext_resource type="Script" path="res://scripts/ui/SectView.gd" id="1_sect"]
+
+[node name="SectView" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_sect")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 10
+
+[node name="Title" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+text = "Sect System"
+horizontal_alignment = 1
+
+[node name="NoSectPanel" type="Control" parent="VBoxContainer"]
+visible = false
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Label" type="Label" parent="VBoxContainer/NoSectPanel"]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 23.0
+grow_horizontal = 2
+text = "Available Sects"
+
+[node name="AvailableSectsList" type="ItemList" parent="VBoxContainer/NoSectPanel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 30.0
+offset_bottom = -40.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="JoinButton" type="Button" parent="VBoxContainer/NoSectPanel"]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -31.0
+grow_horizontal = 2
+grow_vertical = 0
+text = "Join Selected Sect"
+
+[node name="InSectPanel" type="Control" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Header" type="HBoxContainer" parent="VBoxContainer/InSectPanel"]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 26.0
+grow_horizontal = 2
+
+[node name="SectName" type="Label" parent="VBoxContainer/InSectPanel/Header"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Sect Name"
+
+[node name="SectRank" type="Label" parent="VBoxContainer/InSectPanel/Header"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Rank: Disciple"
+
+[node name="Contribution" type="Label" parent="VBoxContainer/InSectPanel/Header"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Contr: 0"
+
+[node name="ShopPanel" type="VBoxContainer" parent="VBoxContainer/InSectPanel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 40.0
+offset_bottom = -40.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="VBoxContainer/InSectPanel/ShopPanel"]
+layout_mode = 2
+text = "Exchange Shop"
+
+[node name="ItemList" type="ItemList" parent="VBoxContainer/InSectPanel/ShopPanel"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="BuyButton" type="Button" parent="VBoxContainer/InSectPanel/ShopPanel"]
+layout_mode = 2
+text = "Buy Selected"
+
+[node name="LeaveButton" type="Button" parent="VBoxContainer/InSectPanel"]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -31.0
+grow_horizontal = 2
+grow_vertical = 0
+text = "Leave Sect"
+
+[connection signal="pressed" from="VBoxContainer/NoSectPanel/JoinButton" to="." method="_on_join_pressed"]
+[connection signal="pressed" from="VBoxContainer/InSectPanel/ShopPanel/BuyButton" to="." method="_on_buy_pressed"]
+[connection signal="pressed" from="VBoxContainer/InSectPanel/LeaveButton" to="." method="_on_leave_pressed"]

@@ -1,0 +1,55 @@
+[
+  {
+    "id": "dialogue_intro_1",
+    "triggers": [
+      {
+        "type": "ENTER_STAGE",
+        "value": "stage_1_1"
+      }
+    ],
+    "steps": [
+      {
+        "speaker_name": "Mysterious Voice",
+        "text": "Welcome to the forest. It is dangerous here.",
+        "options": [
+          {
+            "text": "I am ready.",
+            "next_dialogue_id": "dialogue_intro_2"
+          },
+          {
+            "text": "Run away!",
+            "next_dialogue_id": "EXIT"
+          }
+        ]
+      }
+    ],
+    "one_time": true,
+    "priority": 10
+  },
+  {
+    "id": "dialogue_intro_2",
+    "triggers": [],
+    "steps": [
+      {
+        "speaker_name": "Mysterious Voice",
+        "text": "Prove your strength. Defeat 5 Slimes.",
+        "options": [
+          {
+            "text": "Accept Quest",
+            "actions": {
+                "start_tasks": ["quest_kill_slimes_5"]
+            },
+            "rewards": {
+                "item_currency_gold": 10
+            }
+        },
+        {
+            "text": "No thanks",
+            "next_dialogue_id": "EXIT"
+        }
+        ]
+      }
+    ],
+    "one_time": true
+  }
+]

@@ -1,0 +1,9 @@
+[
+  {
+    "sect_id": "sect_cloud_spirit",
+    "name": "Cloud Spirit Sect",
+    "description": "A righteous sect focusing on wind and cloud cultivation techniques.",
+    "ranks": ["Outer Disciple", "Inner Disciple", "Core Disciple", "Elder", "Sect Leader"],
+    "shop_id": "shop_sect_exchange"
+  }
+]

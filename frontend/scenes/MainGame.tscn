@@ -1,0 +1,40 @@
+[gd_scene load_steps=4 format=3 uid="uid://o7mxor0lmcql"]
+
+[ext_resource type="Script" uid="uid://cdo6763gp5q7c" path="res://scripts/ui/MainGame.gd" id="1_main"]
+[ext_resource type="PackedScene" path="res://scenes/BottomNav.tscn" id="2_nav"]
+[ext_resource type="PackedScene" uid="uid://d30lh6ybmr7ek" path="res://scenes/DialogueOverlay.tscn" id="3_dialogue"]
+
+[node name="MainGame" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_main")
+
+[node name="ViewContainer" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_bottom = -60.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="BottomNav" parent="." instance=ExtResource("2_nav")]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -60.0
+offset_bottom = 0.0
+grow_vertical = 0
+
+[node name="DialogueOverlay" parent="." instance=ExtResource("3_dialogue")]
+visible = false
+layout_mode = 1
+
+[connection signal="navigate" from="BottomNav" to="." method="_on_bottom_nav_navigate"]
+[connection signal="visibility_changed" from="BottomNav" to="BottomNav" method="_on_visibility_changed"]
+[connection signal="visibility_changed" from="DialogueOverlay" to="BottomNav" method="_on_dialogue_overlay_visibility_changed"]
